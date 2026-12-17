@@ -1,74 +1,66 @@
 <h1 align="center">Hi, I'm Clifford Owusu 👋</h1>
 
 <p align="center">
-  <strong>iOS Developer • SwiftUI Engineer • AI Product Builder</strong>
+  <strong>IT Support & Service Desk Specialist • CompTIA A+ • Yellowknife, NT</strong>
 </p>
 
 <p align="center">
-  Building meaningful digital experiences through mobile technology and intelligent systems.
+  Keeping users productive through calm troubleshooting, clear notes, and reliable systems.
 </p>
 
 ---
 
-## 🚀 About Me
+## About Me
 
-I’m an **iOS developer focused on building elegant, scalable mobile experiences with SwiftUI**.
+I work in end-user support with a CS degree and 6+ years solving issues by phone, email, and chat.
 
-My current work is centered on **Resonate**, a digital house of worship platform designed to help individuals and churches experience guided worship, devotion, and hymn-based reflection.
+Today I volunteer remotely on YouVersion's Tier 1 queue (~78 daily requests across 6 apps) while working full-time in Yellowknife long-term care, where daily charting and privacy rules shape how I handle sensitive data.
 
-Alongside iOS development, I’m actively growing into **AI and intelligent product systems**, exploring how machine learning and agentic workflows can power deeply personalized experiences.
-
----
-
-## 🛠 Tech Stack
-
-### Mobile Development
-- Swift
-- SwiftUI
-- Xcode
-- iOS Architecture
-- MVVM
-- State Management
-- NavigationStack
-- Firebase
-
-### AI / Learning Path
-- AWS AI & ML
-- Agentic AI Systems
-- Prompt Engineering
-- Intelligent Product Design
+Outside work, I run a dual-DC Windows Server lab on Hyper-V and build Apple apps on macOS.
 
 ---
 
-## 🌟 Featured Project
+## Tech Stack
 
-### 🎵 Resonate
-A premium devotional hymnal and worship experience app for iOS.
+### Systems, Identity & Networking
+- Windows Server 2025 & Windows 11
+- Active Directory (OUs, groups, users) & GPO
+- Hybrid Entra sync
+- NTFS & share access rules
+- DNS, DHCP failover, TCP/IP, subnetting & NAT
+- Hyper-V, backups & recycle-bin restores
 
-Features include:
-- Hymn discovery
-- Worship flow
-- Guided devotion
-- Audio playback
-- Smart search
-- Notifications & reminders
-- Future AI-powered devotional experiences
-
-Currently focused on scaling adoption for both **individuals and churches**.
-
----
-
-## 🎯 Current Focus
-- Advanced SwiftUI architecture
-- Premium mobile UI/UX
-- AI-powered product experiences
-- AWS AI/ML certification path
-- Shipping meaningful products
+### Support, Scripts & Tools
+- PowerShell lifecycle & daily health scripts
+- ServiceNow, Front, Jira & Teams
+- SQL log debugging
+- macOS, Swift & SwiftUI (side projects)
+- Git & GitHub
 
 ---
 
-## 🤝 Open To
-- iOS Developer roles
-- SwiftUI engineering roles
-- AI product engineering opportunities
-- Mobile app collaborations
+## Featured Project
+
+### [Northern Lights Lab](https://github.com)
+Simulated 15-staff clinic domain (`nlcare.internal`) built on Hyper-V for daily support and admin practice:
+
+- Dual domain controllers with replication checks and DHCP failover
+- Least-privilege folder access and workstation GPOs (screen lock, banner, USB block)
+- CSV-based PowerShell onboarding/offboarding, scheduled health checks, and Event 4740 tracing
+- System-state and share restores, deleted-account recovery, ServiceNow queues, and hybrid Entra sync
+
+*Side apps:* **CarePrompt** (dementia aid) and **Resonate** (hymnal), both shipped on iOS.
+
+---
+
+## Current Focus
+- Tier 1 and Tier 2 desk troubleshooting with clear documentation
+- Expanding hybrid Entra and PowerShell automation builds
+- Studying toward Azure Admin (AZ-104) and Identity Admin (SC-300)
+
+---
+
+## Open To
+- Tier 1 and Tier 2 desk roles
+- IT support positions (Canada remote or Yellowknife)
+- Healthcare IT and clinical support roles
